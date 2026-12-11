@@ -1,0 +1,16 @@
+{
+  "dagger_eval": {
+    "checkpoint": "/home/marinelab/code/piano-movers-marl/experiments/e14_fullcourse/dagger_init.pt",
+    "success": true,
+    "stage": 3,
+    "steps": 397,
+    "return": 53.277
+  },
+  "best_mappo_eval": {
+    "checkpoint": "/home/marinelab/code/piano-movers-marl/experiments/e14_fullcourse/mappo/mappo_update_35.pt",
+    "success": true,
+    "stage": 3,
+    "steps": 365,
+    "return": 53.562
+  }
+}

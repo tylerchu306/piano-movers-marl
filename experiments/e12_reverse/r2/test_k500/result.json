@@ -1,0 +1,22 @@
+{
+  "checkpoint": "experiments/e12_reverse/r2/mappo_update_100.pt",
+  "reset_sample": 0,
+  "reset_pose": [
+    0.20000000298023224,
+    0.0,
+    1.570796251296997
+  ],
+  "seed": 0,
+  "frames": 358,
+  "fps": 40.0,
+  "duration_seconds": 8.95,
+  "steps": 357,
+  "stage": 3,
+  "success": true,
+  "truncated": false,
+  "team_return": 40.0093084689579,
+  "crossing_steps": {
+    "short": 123.109029982806,
+    "long": 281.72502436805513
+  }
+}

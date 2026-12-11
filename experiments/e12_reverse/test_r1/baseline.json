@@ -1,0 +1,264 @@
+{
+  "level": "R1",
+  "max_steps": 500,
+  "successes": 0,
+  "first_crossing_counts": {
+    "short": 21
+  },
+  "successes_short_first": 0,
+  "episodes": [
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.832595705986023
+      ],
+      "short_crossing_step": 23.420591354370117,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.8413223028182983
+      ],
+      "short_crossing_step": 26.491926193237305,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.8500490188598633
+      ],
+      "short_crossing_step": 31.219938278198242,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.8587756156921387
+      ],
+      "short_crossing_step": 24.054201126098633,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.8675023317337036
+      ],
+      "short_crossing_step": 24.82984733581543,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.876228928565979
+      ],
+      "short_crossing_step": 18.658029556274414,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.8849555253982544
+      ],
+      "short_crossing_step": 25.287233352661133,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.8936822414398193
+      ],
+      "short_crossing_step": 33.02082824707031,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9024088382720947
+      ],
+      "short_crossing_step": 19.701820373535156,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9111355543136597
+      ],
+      "short_crossing_step": 17.12877082824707,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.919862151145935
+      ],
+      "short_crossing_step": 16.341388702392578,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9285887479782104
+      ],
+      "short_crossing_step": 31.545339584350586,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9373153448104858
+      ],
+      "short_crossing_step": 30.516931533813477,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9460420608520508
+      ],
+      "short_crossing_step": 19.81867790222168,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9547686576843262
+      ],
+      "short_crossing_step": 21.361665725708008,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9634952545166016
+      ],
+      "short_crossing_step": 16.562734603881836,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.972221851348877
+      ],
+      "short_crossing_step": 18.675291061401367,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9809484481811523
+      ],
+      "short_crossing_step": 18.832517623901367,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9896751642227173
+      ],
+      "short_crossing_step": 13.821114540100098,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        1.9984017610549927
+      ],
+      "short_crossing_step": 27.73056983947754,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.4000000059604645,
+        0.25,
+        2.0071284770965576
+      ],
+      "short_crossing_step": 25.352684020996094,
+      "long_crossing_step": null,
+      "first_crossing": "short",
+      "steps": 500,
+      "success": false
+    }
+  ],
+  "checkpoint": "experiments/e12_reverse/test_k1/mappo_update_1.pt"
+}

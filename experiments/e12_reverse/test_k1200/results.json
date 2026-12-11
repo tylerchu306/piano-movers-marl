@@ -1,0 +1,59 @@
+{
+  "R0": {
+    "reset_sample": 810,
+    "reset_pose": [
+      1.0500000715255737,
+      0.25,
+      4.450589656829834
+    ],
+    "initial_stage": 1,
+    "steps": 59,
+    "success": true,
+    "final_stage": 3,
+    "target_sample": 850,
+    "first_crossing": "already_crossed_at_reset",
+    "final_pose": [
+      1.0549225807189941,
+      0.2506273090839386,
+      4.777794361114502
+    ]
+  },
+  "R1": {
+    "reset_sample": 220,
+    "reset_pose": [
+      0.4000000059604645,
+      0.25,
+      1.919862151145935
+    ],
+    "initial_stage": 1,
+    "steps": 1038,
+    "success": true,
+    "final_stage": 3,
+    "target_sample": 850,
+    "first_crossing": "short",
+    "final_pose": [
+      1.0447748899459839,
+      0.2516815662384033,
+      4.797948837280273
+    ]
+  },
+  "R2": {
+    "reset_sample": 0,
+    "reset_pose": [
+      0.20000000298023224,
+      0.0,
+      1.570796251296997
+    ],
+    "initial_stage": 1,
+    "steps": 1165,
+    "success": true,
+    "final_stage": 3,
+    "target_sample": 850,
+    "first_crossing": "short",
+    "final_pose": [
+      1.0548354387283325,
+      0.2477494329214096,
+      4.7725605964660645
+    ]
+  }
+}

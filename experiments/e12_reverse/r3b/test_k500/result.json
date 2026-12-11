@@ -1,0 +1,20 @@
+{
+  "checkpoint": "experiments/e12_reverse/r3b/mappo_update_200.pt",
+  "checkpoint_sha256": "543eb13d4051799bc47e5967b85c05462aca74cc43397dcbf1a4173ca4e64c28",
+  "reset_pose": [
+    -1.0800000429153442,
+    0.0,
+    1.5707963705062866
+  ],
+  "seed": 0,
+  "frames": 501,
+  "fps": 40.0,
+  "duration_seconds": 12.53,
+  "steps": 500,
+  "stage": 0,
+  "success": false,
+  "truncated": true,
+  "team_return": 2.289872109409771,
+  "gate_1_clear_step": null,
+  "gate_2_crossing_steps": {}
+}

@@ -1,0 +1,25 @@
+{
+  "level": "R3",
+  "max_steps": 500,
+  "successes": 0,
+  "first_crossing_counts": {
+    "neither": 1
+  },
+  "successes_short_first": 0,
+  "episodes": [
+    {
+      "reset_pose": [
+        -1.0800000429153442,
+        0.0,
+        1.5707963705062866
+      ],
+      "gate_1_clear_step": null,
+      "short_crossing_step": null,
+      "long_crossing_step": null,
+      "first_crossing": "neither",
+      "steps": 500,
+      "success": false
+    }
+  ],
+  "checkpoint": "experiments/e12_reverse/r2/mappo_update_100.pt"
+}

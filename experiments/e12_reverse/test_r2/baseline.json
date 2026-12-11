@@ -1,0 +1,145 @@
+{
+  "level": "R2",
+  "max_steps": 500,
+  "successes": 0,
+  "first_crossing_counts": {
+    "long": 9,
+    "neither": 2
+  },
+  "successes_short_first": 0,
+  "episodes": [
+    {
+      "reset_pose": [
+        0.20000000298023224,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 95.65786743164062,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.20250000059604645,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 109.69458770751953,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.20499999821186066,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 98.08380126953125,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.20750001072883606,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 110.15531158447266,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.21000000834465027,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 106.78128051757812,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.21250000596046448,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 88.19050598144531,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.2150000035762787,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": null,
+      "first_crossing": "neither",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.2175000011920929,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 95.84988403320312,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.2200000137090683,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 98.88707733154297,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.2225000113248825,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": 106.07144165039062,
+      "first_crossing": "long",
+      "steps": 500,
+      "success": false
+    },
+    {
+      "reset_pose": [
+        0.22500000894069672,
+        0.0,
+        1.570796251296997
+      ],
+      "short_crossing_step": null,
+      "long_crossing_step": null,
+      "first_crossing": "neither",
+      "steps": 500,
+      "success": false
+    }
+  ],
+  "checkpoint": "experiments/e12_reverse/r1/mappo_update_100.pt"
+}
